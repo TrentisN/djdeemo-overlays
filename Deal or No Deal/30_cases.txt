@@ -1,0 +1,35 @@
+1 x Pack
+2 x Packs
+3 x Packs
+4 x Packs
+5 x Packs
+6 x Packs
+7 x Packs
+8 x Packs
+9 x Packs
+*ETB!
+11 x Packs
+12 x Packs
+13 x Packs
+14 x Packs
+15 x Packs
+16 x Packs
+17 x Packs
+18 x Packs
+19 x Packs
+20 x Packs
+21 x Packs
+22 x Packs
+23 x Packs
+24 x Packs
+25 x Packs
+26 x Packs
+27 x Packs
+28 x Packs
+29 x Packs
+*Booster Box!
+
+# DJdeemO Deal or No Deal prizes
+# One prize per line. 4 - 30 prizes. 
+# Start a line with * to mark a grand prize.
+# Lines starting with # are ignored.
